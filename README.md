@@ -1,1 +1,1 @@
-APlikasi Ujian Online SMK HKTI 2 Purwareja Klampok
+Aplikasi Ujian Online SMK HKTI 2 Purwareja Klampok
